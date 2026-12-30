@@ -31,7 +31,7 @@ Overlays a true-color image, however amplified. Very useful for nighttime.
 | **F10** | Open/close the settings window |
 | **F1** | Quick actions: Crosshair Settings, Settings, Vision Mode |
 | **F8** | Open/close the crosshair and contour editor |
-| **F11** | Open/close the tester console |
+| **F11** | Open/close the tester console (single player only) |
 | **F7** | Reload the configured PNG marker |
 | **F6** | Reset managed colors to default green |
 | **= / - / Home** | Zoom in / zoom out / reset zoom |
